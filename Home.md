@@ -4,5 +4,5 @@ Este projeto é uma aplicação de gerenciamento de tarefas semelhante ao Trello
 
 ## Navegação
 
-- [Introdução](https://github.com/PedroGabriel01/TaskManagementSystem/wiki/Introdução)
-- [Guia de Uso](https://github.com/PedroGabriel01/TaskManagementSystem/wiki/Guia-de-Uso)
+- [Introdução](https://github.com/PedroGabriel01/TaskManagementSystem/wiki/Introduction)
+- [Guia de Uso](https://github.com/PedroGabriel01/TaskManagementSystem/wiki/Usage-Guide)
