@@ -4,7 +4,7 @@ This project aims to create a simple and effective task management tool, allowin
 
 ## Features
 
--Task creation.
--Task editing.
--Task movement between columns.
--Task deletion.
+- Task creation.
+- Task editing.
+- Task movement between columns.
+- Task deletion.
