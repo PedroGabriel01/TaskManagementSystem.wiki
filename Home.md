@@ -1,6 +1,6 @@
 # Welcome to the Task Management System
 
-This project is a task management application similar to Trello, built with Spring Boot, HTML, and plain JavaScript.
+This project is a task management application similar to Trello, built with Spring Boot, mySql, HTML, and plain JavaScript.
 
 ## Navigation
 
