@@ -1,10 +1,10 @@
-## Objetivo do Projeto
+## Project Objective
 
-Este projeto visa criar uma ferramenta simples e eficaz de gerenciamento de tarefas, permitindo aos usuários criar, editar e mover tarefas entre diferentes estados (Pendente, Em Progresso, Concluído).
+This project aims to create a simple and effective task management tool, allowing users to create, edit, and move tasks between different states (Pending, In Progress, Completed).
 
-## Funcionalidades
+## Features
 
-- Criação de tarefas.
-- Edição de tarefas.
-- Movimentação de tarefas entre colunas.
-- Exclusão de tarefas.
+-Task creation.
+-Task editing.
+-Task movement between columns.
+-Task deletion.
