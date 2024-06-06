@@ -1,8 +1,8 @@
-# Bem-vindo ao Sistema de Gerenciamento de Tarefas
+# Welcome to the Task Management System
 
-Este projeto é uma aplicação de gerenciamento de tarefas semelhante ao Trello, construída com Spring Boot, HTML e JavaScript puro.
+This project is a task management application similar to Trello, built with Spring Boot, HTML, and plain JavaScript.
 
-## Navegação
+## Navigation
 
-- [Introdução](https://github.com/PedroGabriel01/TaskManagementSystem/wiki/Introduction)
-- [Guia de Uso](https://github.com/PedroGabriel01/TaskManagementSystem/wiki/Usage-Guide)
+- [Introduction](https://github.com/PedroGabriel01/TaskManagementSystem/wiki/Introduction)
+- [Usage Guide](https://github.com/PedroGabriel01/TaskManagementSystem/wiki/Usage-Guide)
