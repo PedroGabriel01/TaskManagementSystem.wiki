@@ -12,12 +12,14 @@ https://github.com/PedroGabriel01/TaskManagementSystem/assets/73703620/e1d01b05-
 2. Make the changes.
 3. Click on "SAVE".
 
-https://github.com/PedroGabriel01/TaskManagementSystem/assets/73703620/3464dfd5-fd3a-41ab-9f67-945f41da0522
+https://github.com/PedroGabriel01/TaskManagementSystem/assets/73703620/b7c5c002-68e0-4307-8164-2cca6f39eabc
 
 
 ## Changin task status
 
 1. Drag and drop the task in the column.
 
-https://github.com/PedroGabriel01/TaskManagementSystem/assets/73703620/078e6112-eb4c-47d1-b853-59349ba0b9bd
+https://github.com/PedroGabriel01/TaskManagementSystem/assets/73703620/92667994-6990-4a03-b1b6-bcb1e76fd662
+
+
 
